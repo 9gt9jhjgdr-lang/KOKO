@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#230e24">
+<title>من كوكو لروح قلبي هنونتي</title>
+<style>
+:root{color-scheme:dark;--rose:#ff9fbc;--cream:#fff0e7;--muted:#e1b9cb;--ink:#34152c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#230e24;color:var(--cream);font-family:Tahoma,Arial,sans-serif;overflow-x:hidden;line-height:1.9}button,a{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #fff0ba;outline-offset:5px}a{color:inherit;text-decoration:none}
+.sky{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:-1;background:radial-gradient(ellipse at 15% 12%,#6b274b 0,transparent 42%),radial-gradient(ellipse at 85% 60%,#512041 0,transparent 44%),linear-gradient(150deg,#210e26,#35132e 55%,#210e26)}
+.star{position:absolute;border-radius:50%;background:#ffe1ce;box-shadow:0 0 9px #ffbdce;animation:twinkle var(--dur) ease-in-out infinite alternate;animation-delay:var(--delay)}
+@keyframes twinkle{from{opacity:.18;transform:scale(.65)}to{opacity:.95;transform:scale(1.2)}}
+.float{position:absolute;color:#f68dae;opacity:0;animation:rise var(--dur) linear infinite;animation-delay:var(--delay)}
+@keyframes rise{0%{transform:translate(0,40px) rotate(-20deg);opacity:0}15%{opacity:.35}80%{opacity:.25}100%{transform:translate(45px,-110vh) rotate(35deg);opacity:0}}
+.wrap{width:min(1080px,calc(100% - 40px));margin:auto}.top{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff20}.brand{display:flex;align-items:center;gap:10px;font-weight:bold;font-size:15px}.brand-icon{display:grid;place-items:center;width:34px;height:34px;border:1px solid #ff9fbc66;border-radius:50%;color:var(--rose)}.top a{font-size:13px;color:var(--muted)}
+.hero{min-height:620px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:30px;padding:55px 0 65px}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:#ffc2d3;font-size:13px;letter-spacing:.02em}.dot{width:8px;height:8px;background:var(--rose);border-radius:50%;box-shadow:0 0 13px var(--rose)}
+h1{font-size:clamp(42px,6vw,78px);line-height:1.35;margin:15px 0 18px;letter-spacing:-.055em}h1 span{color:var(--rose)}.intro{font-size:clamp(16px,2vw,20px);color:var(--muted);max-width:490px;margin:0 0 25px}.primary{border:0;background:linear-gradient(110deg,#ffb2c8,#ee719e);color:#321329;border-radius:50px;padding:13px 26px;font-weight:bold;box-shadow:0 8px 32px #f775a044;transition:transform .2s,box-shadow .2s}.primary:hover{transform:translateY(-3px);box-shadow:0 12px 36px #f775a066}.primary b{margin-right:9px}
+.scene{position:relative;min-height:390px;display:grid;place-items:center;isolation:isolate}.orbit{position:absolute;width:min(360px,90%);aspect-ratio:1;border:1px solid #ffb5cc3b;border-radius:50%;box-shadow:0 0 65px #f879a522,inset 0 0 55px #f879a51a}.orbit:after{content:"";position:absolute;inset:16px;border:1px dashed #ffb5cc25;border-radius:50%}.envelope{position:relative;width:min(290px,73%);filter:drop-shadow(0 18px 27px #12061780);animation:levitate 4s ease-in-out infinite;transform:rotate(-6deg)}
+@keyframes levitate{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-12px) rotate(-3deg)}}.spark{position:absolute;color:#ffc5d7;text-shadow:0 0 14px #ff87b2;animation:twinkle 1.8s ease-in-out infinite alternate}.s1{top:13%;right:17%;font-size:28px}.s2{bottom:18%;left:12%;font-size:21px;animation-delay:.7s}.s3{top:23%;left:13%;font-size:14px;animation-delay:.4s}
+.divider{height:1px;background:linear-gradient(90deg,transparent,#fbb4cb55,transparent)}section{scroll-margin-top:20px}.notes{padding:45px 0 35px}.section-head{text-align:center;margin-bottom:26px}.kicker{font-size:12px;color:var(--rose)}h2{font-size:clamp(26px,4vw,42px);line-height:1.5;margin:4px 0}.section-head p{margin:0;color:var(--muted);font-size:15px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{min-height:156px;padding:20px;text-align:right;border:1px solid #ffb6ce32;background:linear-gradient(145deg,#ffffff0e,#ffffff05);border-radius:20px;color:var(--cream);transition:transform .25s,border-color .25s}.card:hover{transform:translateY(-4px);border-color:#ff9fbc88}.card .num{font-size:12px;color:var(--rose);direction:ltr;display:block}.card strong{display:block;font-size:19px;margin:6px 0}.card .hint{font-size:13px;color:var(--muted)}.card[aria-expanded=true]{background:#81345255;border-color:#ff9fbc88}.reveal{margin-top:14px;padding:18px 22px;border:1px solid #ffb6ce40;border-radius:18px;background:#ffffff0a;color:var(--cream)}[hidden]{display:none!important}
+.letter{margin:22px auto 48px;max-width:740px;padding:30px clamp(20px,5vw,45px);border:1px solid #ffb6ce40;border-radius:24px;background:linear-gradient(140deg,#70304a66,#ffffff08);text-align:center}.letter h2{font-size:28px}.letter p{color:var(--muted)}.letter-body{text-align:right;border-top:1px solid #ffffff22;margin-top:20px;padding-top:12px;white-space:pre-line}.signature{color:var(--rose)!important;font-weight:bold}footer{text-align:center;padding:20px 0 32px;color:var(--muted);font-size:12px}.burst{position:fixed;pointer-events:none;z-index:5;animation:burst .95s ease-out forwards;color:#ff9fbc}@keyframes burst{to{transform:translate(var(--x),var(--y)) rotate(100deg) scale(.3);opacity:0}}
+@media(max-width:700px){.top{height:62px}.hero{grid-template-columns:1fr;gap:0;padding:32px 0 28px;min-height:0}.hero-copy{text-align:center}.intro{margin:0 auto 20px}.scene{min-height:280px;grid-row:2}.orbit{width:240px}.envelope{width:205px}.cards{grid-template-columns:1fr}.card{min-height:0;padding:14px 18px}.notes{padding:30px 0 20px}.wrap{width:calc(100% - 32px)}.letter{margin-bottom:25px}.top a{font-size:12px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}}
+.scene:before{content:"";position:absolute;width:76%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#f580a744,transparent 69%);filter:blur(14px);z-index:-1}.card{box-shadow:0 12px 35px #160a1d25}.letter-body p{font-size:clamp(16px,2vw,19px);line-height:2.1}</style>
+</head>
+<body>
+<div class="sky" id="sky" aria-hidden="true"></div>
+<div class="wrap">
+<header class="top"><div class="brand"><span class="brand-icon">♡</span> كوكو ♡ هنونتي</div><a href="#letter">الرسالة ↓</a></header>
+<main>
+<div class="hero">
+<div class="hero-copy"><div class="eyebrow"><span class="dot"></span> من كوكو لروح قلبي هنونتي</div>
+<h1>سنة جديدة<br><span>معاكي</span> ♡</h1>
+<p class="intro">كل سنة وإنتِ طيبة يا هنونتي. مبسوط إننا داخلين سنة جديدة سوا، وحبيت أسيبلك هنا شوية كلام من قلبي.</p>
+<button class="primary" id="start">افتحي الرسالة <b>♡</b></button></div>
+<div class="scene" aria-hidden="true"><div class="orbit"></div><span class="spark s1">✦</span><span class="spark s2">✧</span><span class="spark s3">✦</span>
+<svg class="envelope" viewBox="0 0 300 250" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="paper" x2=".8" y2="1"><stop stop-color="#ffe9e5"/><stop offset="1" stop-color="#ffb7cc"/></linearGradient><linearGradient id="fold" x2="1" y2="1"><stop stop-color="#ffa9c2"/><stop offset="1" stop-color="#dc648f"/></linearGradient><linearGradient id="heart" x2=".8" y2="1"><stop stop-color="#ff94b0"/><stop offset="1" stop-color="#bd3b70"/></linearGradient></defs>
+<path d="M15 105 Q15 98 23 92 L143 17 Q150 12 157 17 L277 92 Q285 98 285 105 V222 Q285 234 272 234 H28 Q15 234 15 222Z" fill="#c65b85"/>
+<rect x="43" y="48" width="214" height="155" rx="9" fill="url(#paper)"/>
+<path d="M76 76 H224 M86 88 H214" stroke="#d57b99" stroke-width="3" stroke-linecap="round" opacity=".65"/>
+<path d="M15 104 L149 178 L285 104 V222 Q285 234 272 234 H28 Q15 234 15 222Z" fill="url(#fold)"/>
+<path d="M18 227 L121 153 Q150 136 179 153 L282 227 Q278 234 269 234 H31 Q22 234 18 227Z" fill="#f591ae"/>
+<path d="M20 226 L121 154 M280 226 L179 154" stroke="#d96791" stroke-width="2" opacity=".7"/>
+<path d="M150 184 C140 174 122 165 122 151 C122 135 141 132 150 145 C159 132 178 135 178 151 C178 165 160 176 150 184Z" fill="url(#heart)" stroke="#ffd0db" stroke-width="2"/>
+</svg></div></div>
+<div class="divider"></div>
+<section class="notes" id="notes"><div class="section-head"><div class="kicker">بينّي وبينك</div><h2>تلات حاجات عايز أقولك</h2><p>افتحي كل كارت وشوفي الكلام اللي فيه</p></div>
+<div class="cards">
+<button class="card" aria-expanded="false" data-note="بحب الكلام معاكي، حتى لما يكون عن حاجات عادية. بتبقى أحلى حتة في يومي."><span class="num">01 / ♡</span><strong>وجودك</strong><span class="hint">افتحي الكارت ✦</span></button>
+<button class="card" aria-expanded="false" data-note="شكراً على كل مرة سمعتي كلامي وكنتِ جنبي، وعلى كل ضحكة ضحكناها سوا."><span class="num">02 / ♡</span><strong>شكراً ليكي</strong><span class="hint">افتحي الكارت ✦</span></button>
+<button class="card" aria-expanded="false" data-note="نفسي السنة دي تفرحي بكل حاجة نفسك فيها، ونقضي وقت حلو سوا ونفضل نحكي لبعض عن يومنا."><span class="num">03 / ♡</span><strong>أمنيتي</strong><span class="hint">افتحي الكارت ✦</span></button>
+</div><div class="reveal" id="note" aria-live="polite" hidden></div></section>
+<section class="letter" id="letter"><div class="kicker">رسالة ليكي وحدك</div><h2>يا هنونتي ♡</h2><p id="letterHint">دي رسالتي ليكي في أول السنة.</p>
+<button class="primary" id="openLetter" aria-expanded="false" aria-controls="letterBody">افتحي الرسالة</button>
+<div class="letter-body" id="letterBody" hidden><p>يا هنونتي،
+
+كل سنة وإنتِ طيبة يا حبيبتي. وأنا بفكر في السنة الجديدة، افتكرت كل الأوقات اللي قضيناها سوا. أكتر حاجة بحبها إننا بنقدر نتكلم في أي حاجة، ونضحك على حاجات يمكن محدش غيرنا يفهمها.
+
+نفسي السنة دي تكون خفيفة على قلبك، وتلاقي فيها راحة وفرحة كتير. ونفضل جنب بعض، نحكي ونسمع بعض، ونعمل ذكريات حلوة على مهل.
+
+بحبك، وفرحان إنك معايا في بداية سنة جديدة.</p><p class="signature">من كوكو لروح قلبي هنونتي ♡</p></div></section>
+</main><footer>كوكو ♡ هنونتي · <span id="year"></span></footer></div>
+<script>
+const sky=document.getElementById('sky');
+let seed=19;function rand(){seed=(seed*16807)%2147483647;return (seed-1)/2147483646}
+for(let i=0;i<75;i++){let s=document.createElement('i');s.className='star';let size=1+rand()*2.5;Object.assign(s.style,{left:rand()*100+'%',top:rand()*100+'%',width:size+'px',height:size+'px'});s.style.setProperty('--dur',2+rand()*4+'s');s.style.setProperty('--delay',-rand()*5+'s');sky.append(s)}
+for(let i=0;i<12;i++){let s=document.createElement('span');s.className='float';s.textContent='♡';s.style.left=rand()*100+'%';s.style.bottom='-40px';s.style.fontSize=12+rand()*17+'px';s.style.setProperty('--dur',14+rand()*15+'s');s.style.setProperty('--delay',-rand()*25+'s');sky.append(s)}
+document.getElementById('year').textContent=new Date().getFullYear();
+function burst(el){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;let r=el.getBoundingClientRect();for(let i=0;i<12;i++){let h=document.createElement('span');h.className='burst';h.textContent=i%2?'♡':'✦';h.style.left=r.left+r.width/2+'px';h.style.top=r.top+r.height/2+'px';h.style.setProperty('--x',(Math.random()-.5)*210+'px');h.style.setProperty('--y',-35-Math.random()*130+'px');document.body.append(h);h.addEventListener('animationend',()=>h.remove(),{once:true})}}
+const open=document.getElementById('openLetter'),body=document.getElementById('letterBody');
+function showLetter(){body.hidden=false;open.setAttribute('aria-expanded','true');open.hidden=true;document.getElementById('letterHint').hidden=true;burst(open)}
+open.addEventListener('click',showLetter);
+document.getElementById('start').addEventListener('click',()=>{document.getElementById('letter').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});if(body.hidden)showLetter()});
+const cards=[...document.querySelectorAll('.card')],note=document.getElementById('note');cards.forEach(c=>c.addEventListener('click',()=>{let active=c.getAttribute('aria-expanded')==='true';cards.forEach(x=>x.setAttribute('aria-expanded','false'));note.hidden=active;if(!active){c.setAttribute('aria-expanded','true');note.textContent=c.dataset.note;burst(c)}}));
+</script>
+</body>
+</html>
